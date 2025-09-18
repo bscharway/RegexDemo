@@ -1,0 +1,50 @@
+/*
+Regex Cheat Sheet
+
+Basic Syntax:
+.        Any character except newline
+^        Start of string
+$        End of string
+a|b      a or b (alternation)
+()       Group pattern
+(?:...)  Non-capturing group
+(?<name>...) Named capturing group
+\        Escape special character
+
+Quantifiers:
+*        Zero or more
++        One or more
+?        Zero or one
+{n}      Exactly n times
+{n,}     At least n times
+{n,m}    Between n and m times
+
+Character Classes:
+[abc]    a, b, or c
+[^abc]   Not a, b, or c
+[a-z]    Any lowercase letter
+[A-Z]    Any uppercase letter
+\d       A digit [0-9]
+\D       A non-digit
+\w       Word character [A-Za-z0-9_]
+\W       Non-word character
+\s       Whitespace
+\S       Non-whitespace
+
+Anchors & Boundaries:
+\b       Word boundary
+\B       Not a word boundary
+
+Assertions & Lookarounds:
+(?=...)  Positive lookahead
+(?!...)  Negative lookahead
+(?<=...) Positive lookbehind
+(?<!...) Negative lookbehind
+
+Other Useful Patterns:
+\t       Tab character
+\n       Newline
+\r       Carriage return
+\\       Backslash
+
+*/
